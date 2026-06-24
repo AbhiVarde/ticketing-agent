@@ -1,0 +1,623 @@
+[
+  {
+    "id": "ENG-001",
+    "name": "Yuki Kim",
+    "email": "yuki.kim@company.com",
+    "title": "Engineering Intern",
+    "level": 1,
+    "years_experience": 0,
+    "specialties": [
+      "mobile"
+    ],
+    "secondary_skills": [
+      "security"
+    ],
+    "timezone": "Australia/Sydney",
+    "max_concurrent_tickets": 3,
+    "current_open_tickets": 3,
+    "availability": "available",
+    "on_call": false
+  },
+  {
+    "id": "ENG-002",
+    "name": "Ingrid Khan",
+    "email": "ingrid.khan@company.com",
+    "title": "Engineering Intern",
+    "level": 1,
+    "years_experience": 0,
+    "specialties": [
+      "security"
+    ],
+    "secondary_skills": [
+      "backend"
+    ],
+    "timezone": "America/Sao_Paulo",
+    "max_concurrent_tickets": 2,
+    "current_open_tickets": 1,
+    "availability": "available",
+    "on_call": false
+  },
+  {
+    "id": "ENG-003",
+    "name": "Kwame Wang",
+    "email": "kwame.wang@company.com",
+    "title": "Engineering Intern",
+    "level": 1,
+    "years_experience": 0,
+    "specialties": [
+      "mobile"
+    ],
+    "secondary_skills": [
+      "authentication"
+    ],
+    "timezone": "America/New_York",
+    "max_concurrent_tickets": 3,
+    "current_open_tickets": 0,
+    "availability": "pto",
+    "on_call": false
+  },
+  {
+    "id": "ENG-004",
+    "name": "Ahmed Andersson",
+    "email": "ahmed.andersson@company.com",
+    "title": "Engineering Intern",
+    "level": 1,
+    "years_experience": 1,
+    "specialties": [
+      "observability"
+    ],
+    "secondary_skills": [
+      "devops"
+    ],
+    "timezone": "Asia/Kolkata",
+    "max_concurrent_tickets": 3,
+    "current_open_tickets": 1,
+    "availability": "available",
+    "on_call": false
+  },
+  {
+    "id": "ENG-005",
+    "name": "Pablo Schmidt",
+    "email": "pablo.schmidt@company.com",
+    "title": "Junior Software Engineer",
+    "level": 2,
+    "years_experience": 1,
+    "specialties": [
+      "networking"
+    ],
+    "secondary_skills": [
+      "infrastructure"
+    ],
+    "timezone": "America/New_York",
+    "max_concurrent_tickets": 5,
+    "current_open_tickets": 4,
+    "availability": "available",
+    "on_call": false
+  },
+  {
+    "id": "ENG-006",
+    "name": "Fatima Okafor",
+    "email": "fatima.okafor@company.com",
+    "title": "Junior Software Engineer",
+    "level": 2,
+    "years_experience": 2,
+    "specialties": [
+      "mobile"
+    ],
+    "secondary_skills": [
+      "database"
+    ],
+    "timezone": "Europe/Berlin",
+    "max_concurrent_tickets": 7,
+    "current_open_tickets": 7,
+    "availability": "limited",
+    "on_call": false
+  },
+  {
+    "id": "ENG-007",
+    "name": "Omar Khan",
+    "email": "omar.khan@company.com",
+    "title": "Junior Software Engineer",
+    "level": 2,
+    "years_experience": 1,
+    "specialties": [
+      "frontend"
+    ],
+    "secondary_skills": [
+      "security"
+    ],
+    "timezone": "America/New_York",
+    "max_concurrent_tickets": 4,
+    "current_open_tickets": 3,
+    "availability": "available",
+    "on_call": false
+  },
+  {
+    "id": "ENG-008",
+    "name": "Diego Sato",
+    "email": "diego.sato@company.com",
+    "title": "Junior Software Engineer",
+    "level": 2,
+    "years_experience": 1,
+    "specialties": [
+      "integrations"
+    ],
+    "secondary_skills": [
+      "security"
+    ],
+    "timezone": "Asia/Kolkata",
+    "max_concurrent_tickets": 4,
+    "current_open_tickets": 1,
+    "availability": "available",
+    "on_call": false
+  },
+  {
+    "id": "ENG-009",
+    "name": "Kwame Rossi",
+    "email": "kwame.rossi@company.com",
+    "title": "Junior Software Engineer",
+    "level": 2,
+    "years_experience": 1,
+    "specialties": [
+      "payments"
+    ],
+    "secondary_skills": [
+      "authentication"
+    ],
+    "timezone": "America/New_York",
+    "max_concurrent_tickets": 4,
+    "current_open_tickets": 3,
+    "availability": "available",
+    "on_call": false
+  },
+  {
+    "id": "ENG-010",
+    "name": "Lena Rossi",
+    "email": "lena.rossi@company.com",
+    "title": "Junior Software Engineer",
+    "level": 2,
+    "years_experience": 1,
+    "specialties": [
+      "mobile"
+    ],
+    "secondary_skills": [
+      "security"
+    ],
+    "timezone": "America/New_York",
+    "max_concurrent_tickets": 4,
+    "current_open_tickets": 1,
+    "availability": "available",
+    "on_call": true
+  },
+  {
+    "id": "ENG-011",
+    "name": "Tariq Olsen",
+    "email": "tariq.olsen@company.com",
+    "title": "Junior Software Engineer",
+    "level": 2,
+    "years_experience": 3,
+    "specialties": [
+      "observability"
+    ],
+    "secondary_skills": [
+      "integrations"
+    ],
+    "timezone": "America/Sao_Paulo",
+    "max_concurrent_tickets": 5,
+    "current_open_tickets": 3,
+    "availability": "available",
+    "on_call": false
+  },
+  {
+    "id": "ENG-012",
+    "name": "Leila Park",
+    "email": "leila.park@company.com",
+    "title": "Software Engineer",
+    "level": 3,
+    "years_experience": 6,
+    "specialties": [
+      "database",
+      "frontend"
+    ],
+    "secondary_skills": [
+      "api",
+      "devops"
+    ],
+    "timezone": "America/New_York",
+    "max_concurrent_tickets": 7,
+    "current_open_tickets": 6,
+    "availability": "available",
+    "on_call": false
+  },
+  {
+    "id": "ENG-013",
+    "name": "Nadia Mbeki",
+    "email": "nadia.mbeki@company.com",
+    "title": "Software Engineer",
+    "level": 3,
+    "years_experience": 6,
+    "specialties": [
+      "devops",
+      "infrastructure"
+    ],
+    "secondary_skills": [
+      "authentication",
+      "data-engineering"
+    ],
+    "timezone": "Australia/Sydney",
+    "max_concurrent_tickets": 8,
+    "current_open_tickets": 2,
+    "availability": "available",
+    "on_call": false
+  },
+  {
+    "id": "ENG-014",
+    "name": "Lena Wang",
+    "email": "lena.wang@company.com",
+    "title": "Software Engineer",
+    "level": 3,
+    "years_experience": 3,
+    "specialties": [
+      "devops",
+      "api"
+    ],
+    "secondary_skills": [
+      "machine-learning",
+      "integrations"
+    ],
+    "timezone": "America/New_York",
+    "max_concurrent_tickets": 6,
+    "current_open_tickets": 2,
+    "availability": "available",
+    "on_call": false
+  },
+  {
+    "id": "ENG-015",
+    "name": "Tom Reyes",
+    "email": "tom.reyes@company.com",
+    "title": "Software Engineer",
+    "level": 3,
+    "years_experience": 6,
+    "specialties": [
+      "integrations",
+      "payments"
+    ],
+    "secondary_skills": [
+      "machine-learning",
+      "api"
+    ],
+    "timezone": "Australia/Sydney",
+    "max_concurrent_tickets": 6,
+    "current_open_tickets": 5,
+    "availability": "on_call",
+    "on_call": true
+  },
+  {
+    "id": "ENG-016",
+    "name": "Hana Dubois",
+    "email": "hana.dubois@company.com",
+    "title": "Software Engineer",
+    "level": 3,
+    "years_experience": 5,
+    "specialties": [
+      "integrations",
+      "frontend"
+    ],
+    "secondary_skills": [
+      "backend",
+      "devops"
+    ],
+    "timezone": "Australia/Sydney",
+    "max_concurrent_tickets": 6,
+    "current_open_tickets": 0,
+    "availability": "available",
+    "on_call": false
+  },
+  {
+    "id": "ENG-017",
+    "name": "Marcus Sato",
+    "email": "marcus.sato@company.com",
+    "title": "Software Engineer",
+    "level": 3,
+    "years_experience": 3,
+    "specialties": [
+      "backend",
+      "frontend"
+    ],
+    "secondary_skills": [
+      "machine-learning",
+      "data-engineering"
+    ],
+    "timezone": "America/Los_Angeles",
+    "max_concurrent_tickets": 8,
+    "current_open_tickets": 7,
+    "availability": "available",
+    "on_call": false
+  },
+  {
+    "id": "ENG-018",
+    "name": "Pablo Johansson",
+    "email": "pablo.johansson@company.com",
+    "title": "Software Engineer",
+    "level": 3,
+    "years_experience": 6,
+    "specialties": [
+      "payments",
+      "backend"
+    ],
+    "secondary_skills": [
+      "devops",
+      "networking"
+    ],
+    "timezone": "Europe/London",
+    "max_concurrent_tickets": 9,
+    "current_open_tickets": 9,
+    "availability": "limited",
+    "on_call": false
+  },
+  {
+    "id": "ENG-019",
+    "name": "Sven Patel",
+    "email": "sven.patel@company.com",
+    "title": "Software Engineer",
+    "level": 3,
+    "years_experience": 3,
+    "specialties": [
+      "integrations",
+      "frontend"
+    ],
+    "secondary_skills": [
+      "observability",
+      "authentication"
+    ],
+    "timezone": "Australia/Sydney",
+    "max_concurrent_tickets": 6,
+    "current_open_tickets": 4,
+    "availability": "available",
+    "on_call": true
+  },
+  {
+    "id": "ENG-020",
+    "name": "Leila Andersson",
+    "email": "leila.andersson@company.com",
+    "title": "Software Engineer",
+    "level": 3,
+    "years_experience": 5,
+    "specialties": [
+      "security",
+      "networking"
+    ],
+    "secondary_skills": [
+      "infrastructure",
+      "integrations"
+    ],
+    "timezone": "Europe/Berlin",
+    "max_concurrent_tickets": 7,
+    "current_open_tickets": 5,
+    "availability": "available",
+    "on_call": false
+  },
+  {
+    "id": "ENG-021",
+    "name": "Grace Olsen",
+    "email": "grace.olsen@company.com",
+    "title": "Senior Software Engineer",
+    "level": 4,
+    "years_experience": 7,
+    "specialties": [
+      "frontend",
+      "mobile",
+      "authentication"
+    ],
+    "secondary_skills": [
+      "devops",
+      "networking"
+    ],
+    "timezone": "Europe/London",
+    "max_concurrent_tickets": 11,
+    "current_open_tickets": 11,
+    "availability": "limited",
+    "on_call": false
+  },
+  {
+    "id": "ENG-022",
+    "name": "Yuki Khan",
+    "email": "yuki.khan@company.com",
+    "title": "Senior Software Engineer",
+    "level": 4,
+    "years_experience": 11,
+    "specialties": [
+      "payments",
+      "mobile",
+      "machine-learning"
+    ],
+    "secondary_skills": [
+      "frontend",
+      "backend"
+    ],
+    "timezone": "Asia/Singapore",
+    "max_concurrent_tickets": 9,
+    "current_open_tickets": 2,
+    "availability": "available",
+    "on_call": false
+  },
+  {
+    "id": "ENG-023",
+    "name": "Diego Garcia",
+    "email": "diego.garcia@company.com",
+    "title": "Senior Software Engineer",
+    "level": 4,
+    "years_experience": 10,
+    "specialties": [
+      "devops",
+      "networking",
+      "authentication"
+    ],
+    "secondary_skills": [
+      "database",
+      "infrastructure"
+    ],
+    "timezone": "Europe/London",
+    "max_concurrent_tickets": 10,
+    "current_open_tickets": 1,
+    "availability": "on_call",
+    "on_call": true
+  },
+  {
+    "id": "ENG-024",
+    "name": "Anya Mbeki",
+    "email": "anya.mbeki@company.com",
+    "title": "Senior Software Engineer",
+    "level": 4,
+    "years_experience": 7,
+    "specialties": [
+      "api",
+      "devops",
+      "authentication"
+    ],
+    "secondary_skills": [
+      "observability",
+      "database"
+    ],
+    "timezone": "America/Sao_Paulo",
+    "max_concurrent_tickets": 9,
+    "current_open_tickets": 4,
+    "availability": "available",
+    "on_call": false
+  },
+  {
+    "id": "ENG-025",
+    "name": "Marcus Ivanova",
+    "email": "marcus.ivanova@company.com",
+    "title": "Senior Software Engineer",
+    "level": 4,
+    "years_experience": 6,
+    "specialties": [
+      "authentication",
+      "security",
+      "database"
+    ],
+    "secondary_skills": [
+      "frontend",
+      "backend"
+    ],
+    "timezone": "America/Los_Angeles",
+    "max_concurrent_tickets": 9,
+    "current_open_tickets": 8,
+    "availability": "limited",
+    "on_call": false
+  },
+  {
+    "id": "ENG-026",
+    "name": "Yuki Cohen",
+    "email": "yuki.cohen@company.com",
+    "title": "Senior Software Engineer",
+    "level": 4,
+    "years_experience": 8,
+    "specialties": [
+      "frontend",
+      "integrations",
+      "devops"
+    ],
+    "secondary_skills": [
+      "payments",
+      "security"
+    ],
+    "timezone": "Asia/Singapore",
+    "max_concurrent_tickets": 10,
+    "current_open_tickets": 5,
+    "availability": "available",
+    "on_call": false
+  },
+  {
+    "id": "ENG-027",
+    "name": "Pablo Cohen",
+    "email": "pablo.cohen@company.com",
+    "title": "Senior Software Engineer",
+    "level": 4,
+    "years_experience": 8,
+    "specialties": [
+      "data-engineering",
+      "api",
+      "payments"
+    ],
+    "secondary_skills": [
+      "frontend",
+      "integrations"
+    ],
+    "timezone": "Europe/London",
+    "max_concurrent_tickets": 10,
+    "current_open_tickets": 1,
+    "availability": "available",
+    "on_call": false
+  },
+  {
+    "id": "ENG-028",
+    "name": "Lena Silva",
+    "email": "lena.silva@company.com",
+    "title": "Staff Software Engineer",
+    "level": 5,
+    "years_experience": 10,
+    "specialties": [
+      "authentication",
+      "observability",
+      "frontend",
+      "data-engineering"
+    ],
+    "secondary_skills": [
+      "integrations",
+      "api"
+    ],
+    "timezone": "Europe/London",
+    "max_concurrent_tickets": 13,
+    "current_open_tickets": 10,
+    "availability": "available",
+    "on_call": false
+  },
+  {
+    "id": "ENG-029",
+    "name": "Lucas Costa",
+    "email": "lucas.costa@company.com",
+    "title": "Staff Software Engineer",
+    "level": 5,
+    "years_experience": 18,
+    "specialties": [
+      "authentication",
+      "observability",
+      "integrations",
+      "database"
+    ],
+    "secondary_skills": [
+      "frontend",
+      "networking"
+    ],
+    "timezone": "America/Sao_Paulo",
+    "max_concurrent_tickets": 13,
+    "current_open_tickets": 4,
+    "availability": "available",
+    "on_call": false
+  },
+  {
+    "id": "ENG-030",
+    "name": "Grace Ivanova",
+    "email": "grace.ivanova@company.com",
+    "title": "Staff Software Engineer",
+    "level": 5,
+    "years_experience": 18,
+    "specialties": [
+      "mobile",
+      "integrations",
+      "devops",
+      "data-engineering"
+    ],
+    "secondary_skills": [
+      "security",
+      "infrastructure"
+    ],
+    "timezone": "America/New_York",
+    "max_concurrent_tickets": 14,
+    "current_open_tickets": 6,
+    "availability": "available",
+    "on_call": false
+  }
+]
