@@ -8,6 +8,7 @@
     "start": "next start"
   },
   "dependencies": {
+    "@ai-sdk/groq": "^3.0.42",
     "@ai-sdk/react": "^3.0.211",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
